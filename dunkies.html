@@ -1,0 +1,757 @@
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+<html>
+
+<body>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<script
+  src="https://code.jquery.com/jquery-4.1.0.slim.min.js"
+  integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc="
+  crossorigin="anonymous"></script>
+  <style>
+
+.triangle {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+
+    body{
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+       min-height: 100vh;
+       margin: 0;
+       background-color:black;
+
+    }
+    div.rectangle{
+      border: 2px solid red;
+      border-radius: 25px;
+      background-color: green;
+      color: black;
+      width:600px;
+      height:300px;
+       display: flex;
+      justify-content: center; /* Centers horizontally */
+       align-items: center; 
+       text-align:center;
+    }
+    div.circle {
+     width: 100px;
+     height: 100px;
+      background-color: #007bff;
+      border-radius: 50%;
+     }
+  </style>
+
+  <div class="rectangle animate__animated animate__zoomInLeft">
+     <h1 class="animate__animated animate__wobble">THE RECTANGLE </h1>
+     <h2 class="animate__animated animate__wobble"><br>(with rounded edges)</h2>
+  </div>
+  <div class="circle animate__animated animate__backInRight"></div>
+   <div class="triangle animate__animated animate__backInRight"></div>
+   <script>
+
+function changeColor(shape){
+
+     var colors = ["red", "yellow", "blue", "green", "white", "orange"];
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function processArray(arr) {
+  index =0;
+  while (true) {
+     $("." + shape).css("background-color", arr[index]);
+  index = (index + 1) % arr.length;
+
+    await delay(1000); // Waits 1 second before the next iteration
+  }
+}
+
+processArray(colors);
+}
+
+changeColor("rectangle");
+changeColor("circle");
+changeColor("triangle");
+   </script>
+</body>
+</html>
+
